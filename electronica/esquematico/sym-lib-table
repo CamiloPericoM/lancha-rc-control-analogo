@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Lancha")(type "KiCad")(uri "${KIPRJMOD}/Lancha.kicad_sym")(options "")(descr ""))
+)
